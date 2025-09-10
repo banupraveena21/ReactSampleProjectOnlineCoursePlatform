@@ -1,0 +1,64 @@
+{
+  "courses": [
+    {
+      "id": "101",
+      "title": "React Basics",
+      "description": "Learn the fundamentals of React.",
+      "instructor": "Maheshwaran",
+      "price": 30000,
+      "lessons": [
+        { "id": "1", "title": "JSX and Rendering" },
+        { "id": "2", "title": "Components and Props" },
+        { "id": "3", "title": "useState and Events" }
+      ]
+    },
+    {
+      "id": "102",
+      "title": "Advanced React",
+      "description": "Dive deeper into React hooks and context.",
+      "instructor": "Anita Kumar",
+      "price": 40000,
+      "lessons": [
+        { "id": "1", "title": "useEffect and useContext" },
+        { "id": "2", "title": "Custom Hooks" },
+        { "id": "3", "title": "Performance Optimization" }
+      ]
+    },
+    {
+      "id": "103",
+      "title": "JavaScript Essentials",
+      "description": "Master the core concepts of JavaScript.",
+      "instructor": "Rajesh Singh",
+      "price": 25000,
+      "lessons": [
+        { "id": "1", "title": "Variables and Data Types" },
+        { "id": "2", "title": "Functions and Scope" },
+        { "id": "3", "title": "Promises and Async/Await" }
+      ]
+    },
+    {
+      "id": "104",
+      "title": "Frontend with Tailwind CSS",
+      "description": "Build stunning UIs using Tailwind CSS.",
+      "instructor": "Neha Sharma",
+      "price": 20000,
+      "lessons": [
+        { "id": "1", "title": "Utility-First CSS" },
+        { "id": "2", "title": "Responsive Design" },
+        { "id": "3", "title": "Customizing Tailwind" }
+      ]
+    },
+    {
+      "id": "105",
+      "title": "Node.js and Express",
+      "description": "Create backend APIs with Node.js and Express.",
+      "instructor": "Suresh Patil",
+      "price": 35000,
+      "lessons": [
+        { "id": "1", "title": "Node.js Basics" },
+        { "id": "2", "title": "Express Routing" },
+        { "id": "3", "title": "Middleware and Error Handling" }
+      ]
+    }
+  ]
+}
